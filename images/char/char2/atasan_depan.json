@@ -1,0 +1,30 @@
+{
+"frames": {
+	"atasan_depan0001.png": {
+		"frame": {"x":70, "y":0, "w":10, "h":10},
+		"spriteSourceSize": {"x":35,"y":13,"w":70,"h":26},
+		"sourceSize": {"w":70,"h":26}
+	},
+	"atasan_depan0002.png": {
+		"frame": {"x":70, "y":0, "w":10, "h":10},
+		"spriteSourceSize": {"x":35,"y":13,"w":70,"h":26},
+		"sourceSize": {"w":70,"h":26}
+	},
+	"atasan_depan0003.png": {
+		"frame": {"x":70, "y":0, "w":10, "h":10},
+		"spriteSourceSize": {"x":35,"y":13,"w":70,"h":26},
+		"sourceSize": {"w":70,"h":26}
+	},
+	"atasan_depan0004.png": {
+		"frame": {"x":0, "y":0, "w":69, "h":26},
+		"spriteSourceSize": {"x":1,"y":0,"w":70,"h":26},
+		"sourceSize": {"w":70,"h":26}
+	}
+
+},
+"meta": {
+	"image": "atasan_depan.png",
+	"size": {"w": 128, "h": 32},
+	"scale": "1"
+}
+}

@@ -1,0 +1,285 @@
+{
+"frames": {
+	"char1_kepala0001.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0002.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0003.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0004.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0005.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0006.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0007.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0008.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0009.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0010.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0011.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0012.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0013.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0014.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0015.png": {
+		"frame": {"x":61, "y":72, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0016.png": {
+		"frame": {"x":61, "y":72, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0017.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0018.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0019.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0020.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0021.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0022.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0023.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0024.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0025.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0026.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0027.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0028.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0029.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0030.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0031.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0032.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0033.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0034.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0035.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0036.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0037.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0038.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0039.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0040.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0041.png": {
+		"frame": {"x":61, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0042.png": {
+		"frame": {"x":0, "y":72, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0043.png": {
+		"frame": {"x":0, "y":72, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0044.png": {
+		"frame": {"x":0, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0045.png": {
+		"frame": {"x":0, "y":0, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0046.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0047.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0048.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0049.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0050.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0051.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0052.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0053.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0054.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	},
+	"char1_kepala0055.png": {
+		"frame": {"x":0, "y":144, "w":60, "h":71},
+		"spriteSourceSize": {"x":0,"y":0,"w":60,"h":71},
+		"sourceSize": {"w":60,"h":71}
+	}
+
+},
+"meta": {
+	"image": "char1_kepala_kw.png",
+	"size": {"w": 128, "h": 256},
+	"scale": "1"
+}
+}

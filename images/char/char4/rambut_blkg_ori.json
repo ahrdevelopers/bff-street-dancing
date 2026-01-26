@@ -1,0 +1,30 @@
+{
+"frames": {
+	"rambut_blkg0001.png": {
+		"frame": {"x":0, "y":0, "w":72, "h":79},
+		"spriteSourceSize": {"x":30,"y":0,"w":102,"h":162},
+		"sourceSize": {"w":102,"h":162}
+	},
+	"rambut_blkg0002.png": {
+		"frame": {"x":70, "y":80, "w":65, "h":86},
+		"spriteSourceSize": {"x":0,"y":4,"w":102,"h":162},
+		"sourceSize": {"w":102,"h":162}
+	},
+	"rambut_blkg0003.png": {
+		"frame": {"x":0, "y":242, "w":11, "h":10},
+		"spriteSourceSize": {"x":35,"y":39,"w":102,"h":162},
+		"sourceSize": {"w":102,"h":162}
+	},
+	"rambut_blkg0004.png": {
+		"frame": {"x":0, "y":80, "w":69, "h":161},
+		"spriteSourceSize": {"x":19,"y":1,"w":102,"h":162},
+		"sourceSize": {"w":102,"h":162}
+	}
+
+},
+"meta": {
+	"image": "rambut_blkg_ori.png",
+	"size": {"w": 256, "h": 256},
+	"scale": "1"
+}
+}

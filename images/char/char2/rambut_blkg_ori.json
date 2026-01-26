@@ -1,0 +1,30 @@
+{
+"frames": {
+	"rambut_belakang0001.png": {
+		"frame": {"x":0, "y":152, "w":87, "h":100},
+		"spriteSourceSize": {"x":12,"y":6,"w":151,"h":152},
+		"sourceSize": {"w":151,"h":152}
+	},
+	"rambut_belakang0002.png": {
+		"frame": {"x":273, "y":0, "w":67, "h":115},
+		"spriteSourceSize": {"x":36,"y":12,"w":151,"h":152},
+		"sourceSize": {"w":151,"h":152}
+	},
+	"rambut_belakang0003.png": {
+		"frame": {"x":0, "y":0, "w":151, "h":151},
+		"spriteSourceSize": {"x":0,"y":0,"w":151,"h":152},
+		"sourceSize": {"w":151,"h":152}
+	},
+	"rambut_belakang0004.png": {
+		"frame": {"x":152, "y":0, "w":120, "h":145},
+		"spriteSourceSize": {"x":8,"y":7,"w":151,"h":152},
+		"sourceSize": {"w":151,"h":152}
+	}
+
+},
+"meta": {
+	"image": "rambut_blkg_ori.png",
+	"size": {"w": 512, "h": 256},
+	"scale": "1"
+}
+}

@@ -1,0 +1,70 @@
+{
+"frames": {
+	"item_baju1_10001.png": {
+		"frame": {"x":0, "y":547, "w":136, "h":175},
+		"spriteSourceSize": {"x":0,"y":0,"w":144,"h":179},
+		"sourceSize": {"w":144,"h":179}
+	},
+	"item_baju1_10002.png": {
+		"frame": {"x":0, "y":723, "w":136, "h":175},
+		"spriteSourceSize": {"x":0,"y":0,"w":144,"h":179},
+		"sourceSize": {"w":144,"h":179}
+	},
+	"item_baju1_10003.png": {
+		"frame": {"x":137, "y":547, "w":133, "h":167},
+		"spriteSourceSize": {"x":3,"y":4,"w":144,"h":179},
+		"sourceSize": {"w":144,"h":179}
+	},
+	"item_baju1_20001.png": {
+		"frame": {"x":0, "y":899, "w":125, "h":122},
+		"spriteSourceSize": {"x":1,"y":0,"w":131,"h":127},
+		"sourceSize": {"w":131,"h":127}
+	},
+	"item_baju1_20002.png": {
+		"frame": {"x":126, "y":899, "w":125, "h":122},
+		"spriteSourceSize": {"x":1,"y":0,"w":131,"h":127},
+		"sourceSize": {"w":131,"h":127}
+	},
+	"item_baju1_20003.png": {
+		"frame": {"x":137, "y":715, "w":119, "h":115},
+		"spriteSourceSize": {"x":4,"y":4,"w":131,"h":127},
+		"sourceSize": {"w":131,"h":127}
+	},
+	"item_baju1_30001.png": {
+		"frame": {"x":0, "y":0, "w":149, "h":184},
+		"spriteSourceSize": {"x":1,"y":0,"w":155,"h":188},
+		"sourceSize": {"w":155,"h":188}
+	},
+	"item_baju1_30002.png": {
+		"frame": {"x":0, "y":185, "w":149, "h":184},
+		"spriteSourceSize": {"x":1,"y":0,"w":155,"h":188},
+		"sourceSize": {"w":155,"h":188}
+	},
+	"item_baju1_30003.png": {
+		"frame": {"x":0, "y":370, "w":143, "h":176},
+		"spriteSourceSize": {"x":4,"y":4,"w":155,"h":188},
+		"sourceSize": {"w":155,"h":188}
+	},
+	"item_baju1_40001.png": {
+		"frame": {"x":150, "y":0, "w":107, "h":180},
+		"spriteSourceSize": {"x":1,"y":0,"w":112,"h":185},
+		"sourceSize": {"w":112,"h":185}
+	},
+	"item_baju1_40002.png": {
+		"frame": {"x":150, "y":181, "w":107, "h":180},
+		"spriteSourceSize": {"x":1,"y":0,"w":112,"h":185},
+		"sourceSize": {"w":112,"h":185}
+	},
+	"item_baju1_40003.png": {
+		"frame": {"x":144, "y":370, "w":100, "h":173},
+		"spriteSourceSize": {"x":4,"y":4,"w":112,"h":185},
+		"sourceSize": {"w":112,"h":185}
+	}
+
+},
+"meta": {
+	"image": "btn_baju1.png",
+	"size": {"w": 512, "h": 1024},
+	"scale": "1"
+}
+}

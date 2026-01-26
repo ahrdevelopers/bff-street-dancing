@@ -1,0 +1,30 @@
+{
+"frames": {
+	"bawahan0001.png": {
+		"frame": {"x":0, "y":0, "w":203, "h":106},
+		"spriteSourceSize": {"x":2,"y":0,"w":208,"h":110},
+		"sourceSize": {"w":208,"h":110}
+	},
+	"bawahan0002.png": {
+		"frame": {"x":0, "y":321, "w":101, "h":61},
+		"spriteSourceSize": {"x":40,"y":1,"w":208,"h":110},
+		"sourceSize": {"w":208,"h":110}
+	},
+	"bawahan0003.png": {
+		"frame": {"x":0, "y":107, "w":201, "h":106},
+		"spriteSourceSize": {"x":1,"y":1,"w":208,"h":110},
+		"sourceSize": {"w":208,"h":110}
+	},
+	"bawahan0004.png": {
+		"frame": {"x":0, "y":214, "w":187, "h":106},
+		"spriteSourceSize": {"x":2,"y":0,"w":208,"h":110},
+		"sourceSize": {"w":208,"h":110}
+	}
+
+},
+"meta": {
+	"image": "bawahan.png",
+	"size": {"w": 256, "h": 512},
+	"scale": "1"
+}
+}

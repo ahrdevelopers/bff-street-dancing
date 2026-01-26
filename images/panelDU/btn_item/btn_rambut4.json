@@ -1,0 +1,70 @@
+{
+"frames": {
+	"item_rambut4_10001.png": {
+		"frame": {"x":341, "y":273, "w":102, "h":129},
+		"spriteSourceSize": {"x":1,"y":0,"w":108,"h":133},
+		"sourceSize": {"w":108,"h":133}
+	},
+	"item_rambut4_10002.png": {
+		"frame": {"x":344, "y":0, "w":102, "h":129},
+		"spriteSourceSize": {"x":1,"y":0,"w":108,"h":133},
+		"sourceSize": {"w":108,"h":133}
+	},
+	"item_rambut4_10003.png": {
+		"frame": {"x":344, "y":130, "w":96, "h":121},
+		"spriteSourceSize": {"x":4,"y":4,"w":108,"h":133},
+		"sourceSize": {"w":108,"h":133}
+	},
+	"item_rambut4_20001.png": {
+		"frame": {"x":0, "y":0, "w":118, "h":153},
+		"spriteSourceSize": {"x":1,"y":2,"w":123,"h":159},
+		"sourceSize": {"w":123,"h":159}
+	},
+	"item_rambut4_20002.png": {
+		"frame": {"x":0, "y":154, "w":118, "h":153},
+		"spriteSourceSize": {"x":1,"y":2,"w":123,"h":159},
+		"sourceSize": {"w":123,"h":159}
+	},
+	"item_rambut4_20003.png": {
+		"frame": {"x":232, "y":0, "w":111, "h":147},
+		"spriteSourceSize": {"x":4,"y":4,"w":123,"h":159},
+		"sourceSize": {"w":123,"h":159}
+	},
+	"item_rambut4_30001.png": {
+		"frame": {"x":119, "y":133, "w":112, "h":132},
+		"spriteSourceSize": {"x":4,"y":4,"w":120,"h":140},
+		"sourceSize": {"w":120,"h":140}
+	},
+	"item_rambut4_30002.png": {
+		"frame": {"x":119, "y":0, "w":112, "h":132},
+		"spriteSourceSize": {"x":4,"y":4,"w":120,"h":140},
+		"sourceSize": {"w":120,"h":140}
+	},
+	"item_rambut4_30003.png": {
+		"frame": {"x":232, "y":273, "w":108, "h":128},
+		"spriteSourceSize": {"x":4,"y":4,"w":120,"h":140},
+		"sourceSize": {"w":120,"h":140}
+	},
+	"item_rambut4_40001.png": {
+		"frame": {"x":0, "y":308, "w":115, "h":131},
+		"spriteSourceSize": {"x":4,"y":1,"w":123,"h":136},
+		"sourceSize": {"w":123,"h":136}
+	},
+	"item_rambut4_40002.png": {
+		"frame": {"x":116, "y":308, "w":115, "h":131},
+		"spriteSourceSize": {"x":4,"y":1,"w":123,"h":136},
+		"sourceSize": {"w":123,"h":136}
+	},
+	"item_rambut4_40003.png": {
+		"frame": {"x":232, "y":148, "w":111, "h":124},
+		"spriteSourceSize": {"x":4,"y":4,"w":123,"h":136},
+		"sourceSize": {"w":123,"h":136}
+	}
+
+},
+"meta": {
+	"image": "btn_rambut4.png",
+	"size": {"w": 512, "h": 512},
+	"scale": "1"
+}
+}

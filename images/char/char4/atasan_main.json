@@ -1,0 +1,30 @@
+{
+"frames": {
+	"atasan_main0001.png": {
+		"frame": {"x":0, "y":0, "w":114, "h":131},
+		"spriteSourceSize": {"x":7,"y":5,"w":121,"h":136},
+		"sourceSize": {"w":121,"h":136}
+	},
+	"atasan_main0002.png": {
+		"frame": {"x":0, "y":132, "w":112, "h":122},
+		"spriteSourceSize": {"x":0,"y":0,"w":121,"h":136},
+		"sourceSize": {"w":121,"h":136}
+	},
+	"atasan_main0003.png": {
+		"frame": {"x":113, "y":132, "w":100, "h":81},
+		"spriteSourceSize": {"x":13,"y":12,"w":121,"h":136},
+		"sourceSize": {"w":121,"h":136}
+	},
+	"atasan_main0004.png": {
+		"frame": {"x":115, "y":0, "w":94, "h":75},
+		"spriteSourceSize": {"x":9,"y":17,"w":121,"h":136},
+		"sourceSize": {"w":121,"h":136}
+	}
+
+},
+"meta": {
+	"image": "atasan_main.png",
+	"size": {"w": 256, "h": 256},
+	"scale": "1"
+}
+}

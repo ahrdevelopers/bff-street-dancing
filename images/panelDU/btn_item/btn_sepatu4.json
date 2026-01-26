@@ -1,0 +1,70 @@
+{
+"frames": {
+	"item_sepatu4_10001.png": {
+		"frame": {"x":87, "y":93, "w":86, "h":115},
+		"spriteSourceSize": {"x":0,"y":0,"w":90,"h":119},
+		"sourceSize": {"w":90,"h":119}
+	},
+	"item_sepatu4_10002.png": {
+		"frame": {"x":174, "y":90, "w":86, "h":115},
+		"spriteSourceSize": {"x":0,"y":0,"w":90,"h":119},
+		"sourceSize": {"w":90,"h":119}
+	},
+	"item_sepatu4_10003.png": {
+		"frame": {"x":348, "y":86, "w":78, "h":107},
+		"spriteSourceSize": {"x":4,"y":4,"w":90,"h":119},
+		"sourceSize": {"w":90,"h":119}
+	},
+	"item_sepatu4_20001.png": {
+		"frame": {"x":261, "y":90, "w":86, "h":89},
+		"spriteSourceSize": {"x":0,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_20002.png": {
+		"frame": {"x":261, "y":0, "w":86, "h":89},
+		"spriteSourceSize": {"x":0,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_20003.png": {
+		"frame": {"x":427, "y":86, "w":78, "h":85},
+		"spriteSourceSize": {"x":4,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_30001.png": {
+		"frame": {"x":0, "y":0, "w":86, "h":89},
+		"spriteSourceSize": {"x":0,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_30002.png": {
+		"frame": {"x":174, "y":0, "w":86, "h":89},
+		"spriteSourceSize": {"x":0,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_30003.png": {
+		"frame": {"x":427, "y":0, "w":78, "h":85},
+		"spriteSourceSize": {"x":4,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_40001.png": {
+		"frame": {"x":87, "y":0, "w":86, "h":92},
+		"spriteSourceSize": {"x":0,"y":1,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_40002.png": {
+		"frame": {"x":0, "y":90, "w":86, "h":92},
+		"spriteSourceSize": {"x":0,"y":1,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	},
+	"item_sepatu4_40003.png": {
+		"frame": {"x":348, "y":0, "w":78, "h":85},
+		"spriteSourceSize": {"x":4,"y":4,"w":90,"h":97},
+		"sourceSize": {"w":90,"h":97}
+	}
+
+},
+"meta": {
+	"image": "btn_sepatu4.png",
+	"size": {"w": 512, "h": 256},
+	"scale": "1"
+}
+}

@@ -1,0 +1,30 @@
+{
+"frames": {
+	"char1_rambut0001.png": {
+		"frame": {"x":0, "y":0, "w":128, "h":155},
+		"spriteSourceSize": {"x":17,"y":13,"w":145,"h":168},
+		"sourceSize": {"w":145,"h":168}
+	},
+	"char1_rambut0002.png": {
+		"frame": {"x":236, "y":103, "w":100, "h":121},
+		"spriteSourceSize": {"x":0,"y":0,"w":145,"h":168},
+		"sourceSize": {"w":145,"h":168}
+	},
+	"char1_rambut0003.png": {
+		"frame": {"x":129, "y":0, "w":112, "h":102},
+		"spriteSourceSize": {"x":12,"y":19,"w":145,"h":168},
+		"sourceSize": {"w":145,"h":168}
+	},
+	"char1_rambut0004.png": {
+		"frame": {"x":129, "y":103, "w":106, "h":152},
+		"spriteSourceSize": {"x":8,"y":12,"w":145,"h":168},
+		"sourceSize": {"w":145,"h":168}
+	}
+
+},
+"meta": {
+	"image": "char1_rambut_ori.png",
+	"size": {"w": 512, "h": 256},
+	"scale": "1"
+}
+}

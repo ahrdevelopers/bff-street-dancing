@@ -1,0 +1,70 @@
+{
+"frames": {
+	"item_celana1_10001.png": {
+		"frame": {"x":178, "y":191, "w":85, "h":222},
+		"spriteSourceSize": {"x":0,"y":0,"w":90,"h":227},
+		"sourceSize": {"w":90,"h":227}
+	},
+	"item_celana1_10002.png": {
+		"frame": {"x":264, "y":0, "w":85, "h":222},
+		"spriteSourceSize": {"x":0,"y":0,"w":90,"h":227},
+		"sourceSize": {"w":90,"h":227}
+	},
+	"item_celana1_10003.png": {
+		"frame": {"x":424, "y":223, "w":78, "h":215},
+		"spriteSourceSize": {"x":4,"y":4,"w":90,"h":227},
+		"sourceSize": {"w":90,"h":227}
+	},
+	"item_celana1_20001.png": {
+		"frame": {"x":344, "y":223, "w":79, "h":222},
+		"spriteSourceSize": {"x":4,"y":0,"w":88,"h":227},
+		"sourceSize": {"w":88,"h":227}
+	},
+	"item_celana1_20002.png": {
+		"frame": {"x":350, "y":0, "w":79, "h":222},
+		"spriteSourceSize": {"x":4,"y":0,"w":88,"h":227},
+		"sourceSize": {"w":88,"h":227}
+	},
+	"item_celana1_20003.png": {
+		"frame": {"x":430, "y":0, "w":76, "h":215},
+		"spriteSourceSize": {"x":4,"y":4,"w":88,"h":227},
+		"sourceSize": {"w":88,"h":227}
+	},
+	"item_celana1_30001.png": {
+		"frame": {"x":92, "y":201, "w":85, "h":190},
+		"spriteSourceSize": {"x":2,"y":0,"w":91,"h":194},
+		"sourceSize": {"w":91,"h":194}
+	},
+	"item_celana1_30002.png": {
+		"frame": {"x":178, "y":0, "w":85, "h":190},
+		"spriteSourceSize": {"x":2,"y":0,"w":91,"h":194},
+		"sourceSize": {"w":91,"h":194}
+	},
+	"item_celana1_30003.png": {
+		"frame": {"x":264, "y":223, "w":79, "h":182},
+		"spriteSourceSize": {"x":4,"y":4,"w":91,"h":194},
+		"sourceSize": {"w":91,"h":194}
+	},
+	"item_celana1_40001.png": {
+		"frame": {"x":0, "y":208, "w":91, "h":207},
+		"spriteSourceSize": {"x":1,"y":0,"w":97,"h":212},
+		"sourceSize": {"w":97,"h":212}
+	},
+	"item_celana1_40002.png": {
+		"frame": {"x":0, "y":0, "w":91, "h":207},
+		"spriteSourceSize": {"x":1,"y":0,"w":97,"h":212},
+		"sourceSize": {"w":97,"h":212}
+	},
+	"item_celana1_40003.png": {
+		"frame": {"x":92, "y":0, "w":85, "h":200},
+		"spriteSourceSize": {"x":4,"y":4,"w":97,"h":212},
+		"sourceSize": {"w":97,"h":212}
+	}
+
+},
+"meta": {
+	"image": "btn_celana1.png",
+	"size": {"w": 512, "h": 512},
+	"scale": "1"
+}
+}

@@ -1,0 +1,30 @@
+{
+"frames": {
+	"sepatu10001.png": {
+		"frame": {"x":0, "y":0, "w":37, "h":66},
+		"spriteSourceSize": {"x":1,"y":1,"w":39,"h":69},
+		"sourceSize": {"w":39,"h":69}
+	},
+	"sepatu10002.png": {
+		"frame": {"x":38, "y":0, "w":30, "h":58},
+		"spriteSourceSize": {"x":1,"y":11,"w":39,"h":69},
+		"sourceSize": {"w":39,"h":69}
+	},
+	"sepatu10003.png": {
+		"frame": {"x":0, "y":67, "w":30, "h":58},
+		"spriteSourceSize": {"x":1,"y":11,"w":39,"h":69},
+		"sourceSize": {"w":39,"h":69}
+	},
+	"sepatu10004.png": {
+		"frame": {"x":31, "y":67, "w":30, "h":58},
+		"spriteSourceSize": {"x":1,"y":11,"w":39,"h":69},
+		"sourceSize": {"w":39,"h":69}
+	}
+
+},
+"meta": {
+	"image": "sepatu1.png",
+	"size": {"w": 128, "h": 128},
+	"scale": "1"
+}
+}
